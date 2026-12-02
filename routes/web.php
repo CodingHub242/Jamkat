@@ -27,7 +27,7 @@ Route::get('/', function () {
 })->name('home');
 Route::view('/services', 'pages.services')->name('services');
 Route::view('/shop', 'pages.shop')->name('shop');
-Route::view('/training', 'pages.training')->name('training.page');
+Route::view('/training', 'pages.training')->name('training');
 Route::view('/about', 'pages.about')->name('about');
 Route::view('/blog', 'pages.blog')->name('blog');
 Route::view('/contact', 'pages.contact')->name('contact');
@@ -52,7 +52,7 @@ try {
 });
 
 // Training routes (Student)
-Route::middleware(['auth'])->prefix('training')->name('training.')->group(function () {
+Route::middleware(['auth'])->prefix('learning')->name('training.')->group(function () {
     Route::get('/', [TrainingController::class, 'index'])->name('dashboard');
     Route::get('/course/{course}', [TrainingController::class, 'showCourse'])->name('course');
     Route::get('/course/{course}/video/{video}', [TrainingController::class, 'showVideo'])->name('video');
