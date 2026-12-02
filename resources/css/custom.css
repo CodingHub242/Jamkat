@@ -1,0 +1,17 @@
+.filament-button {
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 8px;
+}
+
+/* Example: Customizing the sidebar */
+.fi-sidebar-nav {
+    background-color: #ddd;
+    color: #000;
+}
+.fi-sidebar-header .dark:bg-gray-900 {
+    background: #ddd !important;
+}
+.fi-main{
+    background: url('../../public/bg.jpg');
+}
