@@ -27,7 +27,7 @@ Route::get('/', function () {
 })->name('home');
 Route::view('/services', 'pages.services')->name('services');
 Route::view('/shop', 'pages.shop')->name('shop');
-Route::view('/training', 'pages.training')->name('training');
+Route::view('/training', 'pages.training')->name('training.page');
 Route::view('/about', 'pages.about')->name('about');
 Route::view('/blog', 'pages.blog')->name('blog');
 Route::view('/contact', 'pages.contact')->name('contact');
