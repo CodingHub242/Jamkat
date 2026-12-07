@@ -133,7 +133,7 @@
 
 @push('scripts')
 <script>
-document.addEventListener('DOMContentLoaded', function() {
+//document.addEventListener('DOMContentLoaded', function() {
     const products = @json($products->map(fn(p) => ['id' => p.id, 'name' => p.name, 'price' => p.price]));
     const services = @json($services->map(fn(s) => ['id' => s.id, 'name' => s.name, 'price' => s.price]));
 
@@ -274,6 +274,6 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
     updateTotals();
-});
+//});
 </script>
 @endpush
