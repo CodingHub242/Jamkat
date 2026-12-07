@@ -134,8 +134,17 @@
 @push('scripts')
 <script>
 //document.addEventListener('DOMContentLoaded', function() {
-    const products = @json($products->map(fn(p) => ['id' => p.id, 'name' => p.name, 'price' => p.price]));
-    const services = @json($services->map(fn(s) => ['id' => s.id, 'name' => s.name, 'price' => s.price]));
+        const products = @json($products->map(fn($p) => [
+            'id' => $p->id,
+            'name' => $p->name,
+            'price' => $p->price
+        ])->values());
+
+        const services = @json($services->map(fn($s) => [
+            'id' => $s->id,
+            'name' => $s->name,
+            'price' => $s->price
+        ])->values());
 
     function populateItemSelect(select, type) {
         select.innerHTML = '<option value="">Select ' + type + '</option>';
