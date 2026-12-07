@@ -119,9 +119,9 @@
                                     <article class="product-card" data-reveal>
                                         <div class="product-image">
                                             @if($product->thumbnail)
-                                                <img src="{{ asset('storage/' . $product->thumbnail) }}" alt="{{ $product->name }}" loading="lazy">
+                                                <img src="{{ asset($product->thumbnail) }}" alt="{{ $product->name }}" loading="lazy">
                                             @elseif($product->images && count($product->images) > 0)
-                                                <img src="{{ asset('storage/' . $product->images[0]) }}" alt="{{ $product->name }}" loading="lazy">
+                                                <img src="{{ asset($product->images[0]) }}" alt="{{ $product->name }}" loading="lazy">
                                             @else
                                                 <img src="{{ asset('assets/workshop.jpg') }}" alt="{{ $product->name }}" loading="lazy">
                                             @endif

@@ -204,7 +204,7 @@
                                     @foreach($cartItems as $item)
                                         <div class="summary-item">
                                             <div class="item-info">
-                                                <img src="{{ $item['product']->thumbnail ? asset('storage/' . $item['product']->thumbnail) : ($item['product']->images && count($item['product']->images) > 0 ? asset('storage/' . $item['product']->images[0]) : asset('assets/workshop.jpg')) }}" alt="{{ $item['product']->name }}" class="item-thumb">
+                                                <img src="{{ $item['product']->thumbnail ? asset(' . $item['product']->thumbnail) : ($item['product']->images && count($item['product']->images) > 0 ? asset(' . $item['product']->images[0]) : asset('assets/workshop.jpg')) }}" alt="{{ $item['product']->name }}" class="item-thumb">
                                                 <div>
                                                     <span class="item-name">{{ $item['product']->name }}</span>
                                                     <span class="item-qty">× {{ $item['quantity'] }}</span>
