@@ -295,6 +295,8 @@
         white-space: nowrap;
     }
 
+    .table-actions a:hover { background: transparent;border:none; box-shadow;none; }
+
     .table-actions form { margin: 0; }
 
     .btn-danger-outline {
