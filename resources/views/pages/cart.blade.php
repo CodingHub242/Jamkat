@@ -155,7 +155,7 @@
             </div>
         </section>
 
-    @endSection
+   
 
 @push('scripts')
 <script>
