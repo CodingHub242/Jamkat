@@ -9,6 +9,8 @@
 
     <title>@yield('title', 'Jamkat Technology Home')</title>
 
+    <meta name="csrf-token" content="{{ csrf_token() }}">
+
     <link rel="stylesheet" href="{{ asset('assets/style.css') }}">
 
     @stack('styles')

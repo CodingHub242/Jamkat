@@ -12,6 +12,6 @@
 .fi-sidebar-header .dark:bg-gray-900 {
     background: #ddd !important;
 }
-/*.fi-body{*/
-/*    background: url('../../public/bg.jpg');*/
-/*}*/
+.fi-main{
+    background: url('../../public/bg.jpg');
+}

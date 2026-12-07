@@ -11,8 +11,11 @@ use App\Http\Controllers\Admin\TrainingModuleController;
 use App\Http\Controllers\Admin\TrainingVideoController;
 use App\Http\Controllers\Auth\CustomerAuthController;
 use App\Http\Controllers\Auth\StudentAuthController;
+use App\Http\Controllers\CartController;
+use App\Http\Controllers\CheckoutController;
 use App\Http\Controllers\CustomerDashboardController;
 use App\Http\Controllers\EventController;
+use App\Http\Controllers\ShopController;
 use App\Http\Controllers\TrainingController;
 use Illuminate\Support\Facades\Route;
 use Illuminate\Support\Facades\DB;
@@ -26,12 +29,26 @@ Route::get('/', function () {
     return view("pages.home");
 })->name('home');
 Route::view('/services', 'pages.services')->name('services');
-Route::view('/shop', 'pages.shop')->name('shop');
+Route::get('/shop', [ShopController::class, 'index'])->name('shop');
+Route::get('/shop/{product:slug}', [ShopController::class, 'show'])->name('product.show');
 Route::view('/training', 'pages.training')->name('training');
 Route::view('/about', 'pages.about')->name('about');
 Route::view('/blog', 'pages.blog')->name('blog');
 Route::view('/contact', 'pages.contact')->name('contact');
 Route::view('/repairs', 'pages.repairs')->name('repairs');
+
+// Cart routes
+Route::get('/cart', [CartController::class, 'index'])->name('cart.index');
+Route::post('/cart/add', [CartController::class, 'add'])->name('cart.add');
+Route::put('/cart/{productId}', [CartController::class, 'update'])->name('cart.update');
+Route::delete('/cart/{productId}', [CartController::class, 'remove'])->name('cart.remove');
+Route::post('/cart/clear', [CartController::class, 'clear'])->name('cart.clear');
+Route::get('/cart/count', [CartController::class, 'count'])->name('cart.count');
+
+// Checkout routes
+Route::get('/checkout', [CheckoutController::class, 'index'])->name('checkout.index');
+Route::post('/checkout', [CheckoutController::class, 'process'])->name('checkout.process');
+Route::get('/checkout/success/{orderNumber}', [CheckoutController::class, 'success'])->name('checkout.success');
 
 // Dashboard (placeholders)
 Route::view('/dashboard', 'dashboard.home')->name('dashboard');
