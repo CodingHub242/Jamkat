@@ -35,9 +35,9 @@
                     <div class="product-gallery">
                         <div class="main-image">
                             @if($product->thumbnail)
-                                <img id="main-product-image" src="{{ asset(' . $product->thumbnail) }}" alt="{{ $product->name }}">
+                                <img id="main-product-image" src="{{ asset($product->thumbnail) }}" alt="{{ $product->name }}">
                             @elseif($product->images && count($product->images) > 0)
-                                <img id="main-product-image" src="{{ asset(' . $product->images[0]) }}" alt="{{ $product->name }}">
+                                <img id="main-product-image" src="{{ asset($product->images[0]) }}" alt="{{ $product->name }}">
                             @else
                                 <img id="main-product-image" src="{{ asset('assets/workshop.jpg') }}" alt="{{ $product->name }}">
                             @endif
@@ -46,9 +46,9 @@
                             <div class="thumbnails">
                                 @foreach($product->images as $index => $image)
                                     <button class="thumbnail {{ $index === 0 ? 'active' : '' }}" 
-                                            onclick="changeMainImage('{{ asset(' . $image) }}', this)"
+                                            onclick="changeMainImage('{{ asset($image) }}', this)"
                                             aria-label="View image {{ $index + 1 }}">
-                                        <img src="{{ asset(' . $image) }}" alt="{{ $product->name }} - Image {{ $index + 1 }}">
+                                        <img src="{{ asset($image) }}" alt="{{ $product->name }} - Image {{ $index + 1 }}">
                                     </button>
                                 @endforeach
                             </div>
@@ -240,9 +240,9 @@
                         <article class="product-card" data-reveal>
                             <div class="product-image">
                                 @if($related->thumbnail)
-                                    <img src="{{ asset(' . $related->thumbnail) }}" alt="{{ $related->name }}" loading="lazy">
+                                    <img src="{{ asset($related->thumbnail) }}" alt="{{ $related->name }}" loading="lazy">
                                 @elseif($related->images && count($related->images) > 0)
-                                    <img src="{{ asset(' . $related->images[0]) }}" alt="{{ $related->name }}" loading="lazy">
+                                    <img src="{{ asset($related->images[0]) }}" alt="{{ $related->name }}" loading="lazy">
                                 @else
                                     <img src="{{ asset('assets/workshop.jpg') }}" alt="{{ $related->name }}" loading="lazy">
                                 @endif

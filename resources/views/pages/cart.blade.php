@@ -52,9 +52,9 @@
                                     <div class="cart-item" data-product-id="{{ $item['product']->id }}">
                                         <div class="item-image">
                                             @if($item['product']->thumbnail)
-                                                <img src="{{ asset(' . $item['product']->thumbnail) }}" alt="{{ $item['product']->name }}">
+                                                <img src="{{ asset($item['product']->thumbnail) }}" alt="{{ $item['product']->name }}">
                                             @elseif($item['product']->images && count($item['product']->images) > 0)
-                                                <img src="{{ asset(' . $item['product']->images[0]) }}" alt="{{ $item['product']->name }}">
+                                                <img src="{{ asset($item['product']->images[0]) }}" alt="{{ $item['product']->name }}">
                                             @else
                                                 <img src="{{ asset('assets/workshop.jpg') }}" alt="{{ $item['product']->name }}">
                                             @endif
