@@ -27,7 +27,7 @@
         <!-- Cart Section -->
         <section class="section">
             <div class="container">
-                @if($cartItems->isEmpty())
+                @if(empty($cartItems))
                     <div class="empty-cart" data-reveal>
                         <svg width="100" height="100" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
                             <circle cx="9" cy="21" r="1"/>
