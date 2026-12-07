@@ -183,7 +183,7 @@
                                     Edit
                                 </a>
 
-                                <form
+                                <form style="background:none; border:none; box-shadow:none;"
                                     action="{{ route('admin.products.destroy', $product) }}"
                                     method="POST"
                                     onsubmit="return confirm('Are you sure you want to delete this product?')"
@@ -295,7 +295,7 @@
         white-space: nowrap;
     }
 
-    .table-actions a:hover { background: transparent;border:none; box-shadow;none; }
+    .table-actions a:hover { background: none;border:none; box-shadow:none; }
 
     .table-actions form { margin: 0; }
 
