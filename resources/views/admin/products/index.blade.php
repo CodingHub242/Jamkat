@@ -171,14 +171,14 @@
                             <div class="table-actions">
                                 <a
                                     href="{{ route('admin.products.show', $product) }}"
-                                    class="btn btn-sm btn-outline"
+                                    class="btn btn-sm"
                                 >
                                     View
                                 </a>
 
                                 <a
                                     href="{{ route('admin.products.edit', $product) }}"
-                                    class="btn btn-sm btn-outline"
+                                    class="btn btn-sm"
                                 >
                                     Edit
                                 </a>
@@ -291,6 +291,7 @@
         display: flex;
         justify-content: flex-end;
         gap: 6px;
+        color:darkred;
         white-space: nowrap;
     }
 
