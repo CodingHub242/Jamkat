@@ -155,7 +155,7 @@
             </div>
         </section>
 
-   
+ @endsection
 
 @push('scripts')
 <script>
@@ -221,4 +221,4 @@
             }
         });
 </script>
-@endsection
+@endpush
