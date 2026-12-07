@@ -259,17 +259,25 @@
 @push('scripts')
 <script>
 //document.addEventListener('DOMContentLoaded', function () {
-    const products = @json($products->map(fn ($p) => [
-        'id' => $p->id,
-        'name' => $p->name,
-        'price' => $p->price,
-    ])->values());
+  @php
+    $productData = $products->map(function ($p) {
+        return [
+            'id' => $p->id,
+            'name' => $p->name,
+            'price' => $p->price,
+        ];
+    })->values();
 
-    const services = @json($services->map(fn ($s) => [
-        'id' => $s->id,
-        'name' => $s->name,
-        'price' => $s->price,
-    ])->values());
+    $serviceData = $services->map(function ($s) {
+        return [
+            'id' => $s->id,
+            'name' => $s->name,
+            'price' => $s->price,
+        ];
+    })->values();
+@endphp
+const products = {{ Illuminate\Support\Js::from($productData) }};
+const services = {{ Illuminate\Support\Js::from($serviceData) }};
 
     const container = document.getElementById('orderItemsContainer');
     const addItemBtn = document.getElementById('addItemBtn');
