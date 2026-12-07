@@ -258,7 +258,7 @@
 
 @push('scripts')
 <script>
-//document.addEventListener('DOMContentLoaded', function () {
+document.addEventListener('DOMContentLoaded', function () {
   @php
     $productData = $products->map(function ($p) {
         return [
@@ -420,6 +420,6 @@ const services = {{ Illuminate\Support\Js::from($serviceData) }};
     });
 
     updateTotals();
-//});
+});
 </script>
 @endpush
