@@ -116,7 +116,7 @@
                         @else
                             <div class="product-grid" id="product-grid">
                                 @foreach($products as $product)
-                                    <article class="product-card" data-reveal>
+                                    <article class="product-card">
                                         <div class="product-image">
                                             @if($product->thumbnail)
                                                 <img src="{{ asset($product->thumbnail) }}" alt="{{ $product->name }}" loading="lazy">
