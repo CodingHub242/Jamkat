@@ -153,7 +153,7 @@
                                                     @csrf
                                                     <input type="hidden" name="product_id" value="{{ $product->id }}">
                                                     <input type="hidden" name="quantity" value="1">
-                                                    <button style="border-radius: 0px;margin-left: -15px;width: 200px;" type="submit" 
+                                                    <button style="border-radius: 0px;width: 200px;" type="submit" 
                                                             class="btn btn-primary add-to-cart-btn"
                                                             {{ !$product->isInStock() ? 'disabled' : '' }}
                                                             data-product-name="{{ $product->name }}">
