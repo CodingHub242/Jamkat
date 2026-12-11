@@ -149,11 +149,11 @@
                                             </div>
                                             <p class="product-description">{{ Str::limit($product->short_description ?? $product->description, 100) }}</p>
                                             <div class="product-actions">
-                                                <form action="{{ route('cart.add') }}" method="POST" class="add-to-cart-form">
+                                                <form action="{{ route('cart.add') }}" method="POST" class="add-to-cart-form" style="box-shadow:none;background:transparent;border:none;padding:0;">
                                                     @csrf
                                                     <input type="hidden" name="product_id" value="{{ $product->id }}">
                                                     <input type="hidden" name="quantity" value="1">
-                                                    <button type="submit" 
+                                                    <button style="border-radius: 0px;margin-left: -15px;width: 200px;" type="submit" 
                                                             class="btn btn-primary add-to-cart-btn"
                                                             {{ !$product->isInStock() ? 'disabled' : '' }}
                                                             data-product-name="{{ $product->name }}">
