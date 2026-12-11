@@ -2,7 +2,7 @@
 
 @section('title', 'About | Jamkat Technology Home')
 
-@section('description', 'Phone and laptop repairs, accessories, DStv installation and practical repair training in Ghana.')
+@section('description', 'Phone and laptop repairs, accessories, DStv and CCTV installation, and practical repair training in Ghana.')
 
 @section('content')
         <!-- Page Hero -->
@@ -11,7 +11,7 @@
             <div class="container">
 
                 <div class="breadcrumbs">
-                    <a href="index.html">Home</a> / About
+                    <a href="{{ route('home') }}">Home</a> / About
                 </div>
 
                 <span class="eyebrow">About Jamkat</span>
@@ -31,7 +31,7 @@
             <div class="container split">
 
                 <img
-                    src="assets/technician-portrait.jpg"
+                    src="{{ asset('assets/technician-portrait.jpg') }}"
                     alt="Jamkat technician"
                 >
 
@@ -42,9 +42,9 @@
                     <p class="intro">
                         Jamkat Technology Home brings a range of technology
                         services together — device repairs, accessories,
-                        pre-owned phones, DStv installation and practical
-                        repair training. Our aim is to make getting help
-                        with technology simpler and more accessible.
+                        pre-owned phones, DStv and CCTV installation, and
+                        practical repair training. Our aim is to make getting
+                        help with technology simpler and more accessible.
                     </p>
 
                     <p class="intro" style="margin-top:16px">
@@ -53,7 +53,7 @@
                         customers to have a clear place to start.
                     </p>
 
-                    <a class="btn btn-primary" href="contact.html">
+                    <a class="btn btn-primary" href="{{ route('contact') }}">
                         Talk to Jamkat →
                     </a>
 
@@ -82,7 +82,7 @@
                     </div>
 
                     <img
-                        src="assets/jamkat-logo.png"
+                        src="{{ asset('assets/jamkat-logo.png') }}"
                         alt="Jamkat Technology Home logo"
                         style="width:135px;height:135px;object-fit:contain"
                     >

@@ -2,7 +2,7 @@
 
 @section('title', 'Training | Jamkat Technology Home')
 
-@section('description', 'Phone and laptop repairs, accessories, DStv installation and practical repair training in Ghana.')
+@section('description', 'Phone and laptop repairs, accessories, DStv and CCTV installation, and practical repair training in Ghana.')
 
 @section('content')
 
@@ -12,7 +12,7 @@
             <div class="container">
 
                 <div class="breadcrumbs">
-                    <a href="index.html">Home</a> / Training
+                    <a href="{{ route('home') }}">Home</a> / Training
                 </div>
 
                 <span class="eyebrow">Learn a practical tech skill</span>
@@ -33,7 +33,7 @@
             <div class="container split">
 
                 <img
-                    src="assets/workshop-training.jpg"
+                    src="{{ asset('assets/workshop-training.jpg') }}"
                     alt="Practical electronics repair training environment"
                 >
 
@@ -55,7 +55,7 @@
                         <li>Ask about training duration and fees</li>
                     </ul>
 
-                    <a class="btn btn-primary" href="contact.html">
+                    <a class="btn btn-primary" href="{{ route('contact') }}">
                         Enquire about training →
                     </a>
 
@@ -77,7 +77,7 @@
                         </p>
                     </div>
 
-                    <a class="btn btn-primary" href="contact.html">
+                    <a class="btn btn-primary" href="{{ route('contact') }}">
                         Make an enquiry →
                     </a>
 

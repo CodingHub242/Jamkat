@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <meta name="description"
-          content="@yield('description', 'Phone and laptop repairs, accessories, pre-owned phones and technical training in Ghana.')">
+          content="@yield('description', 'Phone and laptop repairs, accessories, DStv and CCTV installation, pre-owned phones and technical training in Ghana.')">
 
     <title>@yield('title', 'Jamkat Technology Home')</title>
 

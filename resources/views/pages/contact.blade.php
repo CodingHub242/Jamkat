@@ -2,7 +2,7 @@
 
 @section('title', 'Contact | Jamkat Technology Home')
 
-@section('description', 'Phone and laptop repairs, accessories, DStv installation and practical repair training in Ghana.')
+@section('description', 'Phone and laptop repairs, accessories, DStv and CCTV installation, and practical repair training in Ghana.')
 
 @section('content')
 
@@ -12,7 +12,7 @@
             <div class="container">
 
                 <div class="breadcrumbs">
-                    <a href="index.html">Home</a> / Contact
+                    <a href="{{ route('home') }}">Home</a> / Contact
                 </div>
 
                 <span class="eyebrow">Let’s get your tech sorted</span>
@@ -23,8 +23,8 @@
                 </h1>
 
                 <p>
-                    For repairs, accessories, pre-owned phones, DStv installation
-                    or training enquiries, contact Jamkat Technology Home.
+                    For repairs, accessories, pre-owned phones, DStv or CCTV
+                    installation, and training enquiries, contact Jamkat Technology Home.
                 </p>
 
             </div>
@@ -109,6 +109,7 @@
                                 <option>Phone accessories</option>
                                 <option>Pre-owned phone</option>
                                 <option>DStv installation</option>
+                                <option>CCTV installation</option>
                                 <option>Repair training</option>
                                 <option>Other</option>
                             </select>
