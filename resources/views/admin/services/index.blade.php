@@ -84,10 +84,10 @@
                                     @endif
                                 </td>
                                 <td>
-                                    <a href="{{ route('admin.services.edit', $service) }}" class="btn btn-outline btn-sm" style="color:var(--ink);border-color:var(--line);">Edit</a>
-                                    <form method="POST" action="{{ route('admin.services.destroy', $service) }}" style="display:inline;" onsubmit="return confirm('Delete this service?')">
+                                    <a href="{{ route('admin.services.edit', $service) }}" class="btn btn-outline btn-sm" style="color:var(--ink);border-color:var(--line);border-radius: 0px;padding: 5px;">Edit</a>
+                                    <form method="POST" action="{{ route('admin.services.destroy', $service) }}" style="display:inline;border:none;background:transparent;box-shadow:none;" onsubmit="return confirm('Delete this service?')">
                                         @csrf @method('DELETE')
-                                        <button type="submit" class="btn btn-outline btn-sm" style="color:var(--danger);border-color:var(--danger);">Delete</button>
+                                        <button type="submit" class="btn btn-outline btn-sm" style="color:var(--danger);border-color:var(--danger);border-radius: 0px;margin-top: 5px;padding: 5px;">Delete</button>
                                     </form>
                                 </td>
                             </tr>
