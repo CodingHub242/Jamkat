@@ -2,7 +2,7 @@
 
 @section('title', 'Shop | Jamkat Technology Home')
 
-@section('description', 'Phone and laptop repairs, accessories, DStv installation and practical repair training in Ghana.')
+@section('description', 'Phone and laptop repairs, accessories, DStv and CCTV installation, and practical repair training in Ghana.')
 
 @section('content')
 

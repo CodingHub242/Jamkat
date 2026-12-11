@@ -309,7 +309,7 @@ h3 {
 
 .trustgrid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
     gap: 20px;
 }
 
@@ -385,6 +385,11 @@ h3 {
     transition: .2s;
 }
 
+.cards .card {
+    display: flex;
+    flex-direction: column;
+}
+
 .card:hover {
     transform: translateY(-4px);
     box-shadow: var(--shadow);
@@ -413,6 +418,16 @@ h3 {
     font-weight: 800;
     color: #c96500;
     font-size: 13px;
+}
+
+.cards .card a.textlink {
+    margin-top: auto;
+    padding-top: 12px;
+}
+
+:where(a, button, input, select, textarea):focus-visible {
+    outline: 3px solid var(--orange2);
+    outline-offset: 3px;
 }
 
 

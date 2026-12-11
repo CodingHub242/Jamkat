@@ -2,7 +2,7 @@
 
 @section('title', 'Home | Jamkat Technology Home')
 
-@section('description', 'Phone and laptop repairs, accessories, DStv installation and practical repair training in Ghana.')
+@section('description', 'Phone and laptop repairs, accessories, DStv and CCTV installation, and practical repair training in Ghana.')
 
 @section('content')
 
@@ -27,16 +27,16 @@
 
                     <p>
                         Phone and laptop repairs, quality accessories,
-                        pre-owned phones, DStv installation and practical
-                        repair training — all in one place.
+                        pre-owned phones, DStv and CCTV installation, and
+                        practical repair training — all in one place.
                     </p>
 
                     <div class="hero-actions">
-                        <a class="btn btn-primary" href="repairs.html">
+                        <a class="btn btn-primary" href="{{ route('repairs') }}">
                             Book a repair&nbsp; →
                         </a>
 
-                        <a class="btn btn-outline" href="services.html">
+                        <a class="btn btn-outline" href="{{ route('services') }}">
                             Explore services
                         </a>
                     </div>
@@ -47,7 +47,7 @@
                 <div class="hero-photo" data-tilt>
 
                     <img
-                        src="assets/technician-portrait.jpg"
+                        src="{{ asset('assets/technician-portrait.jpg') }}"
                         alt="Jamkat technician in the electronics repair workshop"
                     >
 
@@ -101,6 +101,16 @@
 
 
                 <div class="trustitem" data-reveal>
+                    <span class="trusticon">◉</span>
+
+                    <div>
+                        <b>CCTV security</b>
+                        <small>Camera installation & setup</small>
+                    </div>
+                </div>
+
+
+                <div class="trustitem" data-reveal>
                     <span class="trusticon">⚙</span>
 
                     <div>
@@ -147,7 +157,7 @@
                             faults. Tell us your model and issue.
                         </p>
 
-                        <a class="textlink" href="repairs.html">
+                        <a class="textlink" href="{{ route('repairs') }}">
                             Explore repairs →
                         </a>
                     </article>
@@ -163,7 +173,7 @@
                             laptop hardware and software issues.
                         </p>
 
-                        <a class="textlink" href="repairs.html">
+                        <a class="textlink" href="{{ route('repairs') }}">
                             Explore repairs →
                         </a>
                     </article>
@@ -179,8 +189,24 @@
                             troubleshooting for your setup.
                         </p>
 
-                        <a class="textlink" href="services.html">
+                        <a class="textlink" href="{{ route('services') }}">
                             Learn more →
+                        </a>
+                    </article>
+
+
+                    <article class="card">
+                        <div class="card-icon">◉</div>
+
+                        <h3>CCTV installation</h3>
+
+                        <p>
+                            Get security cameras installed and set up for
+                            your home or business.
+                        </p>
+
+                        <a class="textlink" href="{{ route('contact') }}">
+                            Ask about CCTV installation →
                         </a>
                     </article>
 
@@ -195,7 +221,7 @@
                             and everyday essentials.
                         </p>
 
-                        <a class="textlink" href="shop.html">
+                        <a class="textlink" href="{{ route('shop') }}">
                             Browse shop →
                         </a>
                     </article>
@@ -211,7 +237,7 @@
                             phones. Ask about available models.
                         </p>
 
-                        <a class="textlink" href="shop.html">
+                        <a class="textlink" href="{{ route('shop') }}">
                             Ask about stock →
                         </a>
                     </article>
@@ -227,7 +253,7 @@
                             phone repair training.
                         </p>
 
-                        <a class="textlink" href="training.html">
+                        <a class="textlink" href="{{ route('training') }}">
                             Explore training →
                         </a>
                     </article>
@@ -245,7 +271,7 @@
             <div class="container split">
 
                 <img
-                    src="assets/workshop.jpg"
+                    src="{{ asset('assets/workshop.jpg') }}"
                     alt="Jamkat Technology Home repair workshop"
                     data-image-parallax
                     data-reveal
@@ -284,7 +310,7 @@
                         </li>
                     </ul>
 
-                    <a class="btn btn-dark" href="about.html">
+                    <a class="btn btn-dark" href="{{ route('about') }}">
                         Get to know Jamkat&nbsp; →
                     </a>
 
@@ -315,7 +341,7 @@
                         </p>
                     </div>
 
-                    <a class="btn btn-primary" href="contact.html">
+                    <a class="btn btn-primary" href="{{ route('contact') }}">
                         Contact Jamkat&nbsp; →
                     </a>
 

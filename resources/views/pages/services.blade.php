@@ -2,7 +2,7 @@
 
 @section('title', 'Services | Jamkat Technology Home')
 
-@section('description', 'Phone and laptop repairs, accessories, DStv installation and practical repair training in Ghana.')
+@section('description', 'Phone and laptop repairs, accessories, DStv and CCTV installation, and practical repair training in Ghana.')
 
 @section('content')
 
@@ -12,7 +12,7 @@
             <div class="container">
 
                 <div class="breadcrumbs">
-                    <a href="index.html">Home</a> / Services
+                    <a href="{{ route('home') }}">Home</a> / Services
                 </div>
 
                 <span class="eyebrow">Our services</span>
@@ -39,7 +39,7 @@
                             Screen, charging, battery and other phone faults.
                             Tell us the model and issue.
                         </p>
-                        <a class="textlink" href="repairs.html">
+                        <a class="textlink" href="{{ route('repairs') }}">
                             Request phone repair →
                         </a>
                     </article>
@@ -51,7 +51,7 @@
                             Diagnosis and repair support for common laptop
                             hardware and software issues.
                         </p>
-                        <a class="textlink" href="repairs.html">
+                        <a class="textlink" href="{{ route('repairs') }}">
                             Request laptop repair →
                         </a>
                     </article>
@@ -63,8 +63,20 @@
                             Dish installation, signal checks and
                             troubleshooting for your setup.
                         </p>
-                        <a class="textlink" href="contact.html">
+                        <a class="textlink" href="{{ route('contact') }}">
                             Ask about installation →
+                        </a>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon">◉</div>
+                        <h3>CCTV installation</h3>
+                        <p>
+                            Security camera installation and setup for
+                            homes and businesses.
+                        </p>
+                        <a class="textlink" href="{{ route('contact') }}">
+                            Ask about CCTV installation →
                         </a>
                     </article>
 
@@ -75,7 +87,7 @@
                             Chargers, cables, cases, screen protectors
                             and everyday essentials.
                         </p>
-                        <a class="textlink" href="shop.html">
+                        <a class="textlink" href="{{ route('shop') }}">
                             Ask about accessories →
                         </a>
                     </article>
@@ -87,7 +99,7 @@
                             Explore carefully checked, non-brand-new phones.
                             Ask about available models.
                         </p>
-                        <a class="textlink" href="shop.html">
+                        <a class="textlink" href="{{ route('shop') }}">
                             Ask about available phones →
                         </a>
                     </article>
@@ -99,7 +111,7 @@
                             Build practical skills through hands-on
                             phone repair training.
                         </p>
-                        <a class="textlink" href="training.html">
+                        <a class="textlink" href="{{ route('training') }}">
                             Enquire about training →
                         </a>
                     </article>
@@ -113,7 +125,7 @@
             <div class="container split">
 
                 <img
-                    src="assets/technician-workshop.jpg"
+                    src="{{ asset('assets/technician-workshop.jpg') }}"
                     alt="Technician working with phone repair equipment"
                 >
 
@@ -128,7 +140,7 @@
                         relevant so we can guide you.
                     </p>
 
-                    <a class="btn btn-primary" href="contact.html">
+                    <a class="btn btn-primary" href="{{ route('contact') }}">
                         Send an enquiry →
                     </a>
                 </div>

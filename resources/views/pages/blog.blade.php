@@ -2,7 +2,7 @@
 
 @section('title', 'Blog | Jamkat Technology Home')
 
-@section('description', 'Phone and laptop repairs, accessories, DStv installation and practical repair training in Ghana.')
+@section('description', 'Phone and laptop repairs, accessories, DStv and CCTV installation, and practical repair training in Ghana.')
 
 @section('content')
 
@@ -13,7 +13,7 @@
             <div class="container">
 
                 <div class="breadcrumbs">
-                    <a href="index.html">Home</a> / Blog
+                    <a href="{{ route('home') }}">Home</a> / Blog
                 </div>
 
                 <span class="eyebrow">Device care & everyday tech</span>
@@ -38,7 +38,7 @@
                     <article class="card blog-card">
 
                         <img
-                            src="assets/technician-portrait.jpg"
+                            src="{{ asset('assets/technician-portrait.jpg') }}"
                             alt="Phone repair technician"
                         >
 
@@ -53,8 +53,8 @@
                             keeping your device in good condition.
                         </p>
 
-                        <a class="textlink" href="blog-phone-care.html">
-                            Read article →
+                        <a class="textlink" href="{{ route('contact') }}">
+                            Ask us about phone care →
                         </a>
 
                     </article>
@@ -63,7 +63,7 @@
                     <article class="card blog-card">
 
                         <img
-                            src="assets/technician-workshop.jpg"
+                            src="{{ asset('assets/technician-workshop.jpg') }}"
                             alt="Phone repair tools"
                         >
 
@@ -76,8 +76,8 @@
                             stops cooperating.
                         </p>
 
-                        <a class="textlink" href="blog-battery.html">
-                            Read article →
+                        <a class="textlink" href="{{ route('contact') }}">
+                            Ask about battery service →
                         </a>
 
                     </article>
@@ -86,7 +86,7 @@
                     <article class="card blog-card">
 
                         <img
-                            src="assets/workshop.jpg"
+                            src="{{ asset('assets/workshop.jpg') }}"
                             alt="Technology shop"
                         >
 
@@ -101,8 +101,8 @@
                             choice.
                         </p>
 
-                        <a class="textlink" href="blog-used-phone.html">
-                            Read article →
+                        <a class="textlink" href="{{ route('shop') }}">
+                            Browse available phones →
                         </a>
 
                     </article>
@@ -111,7 +111,7 @@
                     <article class="card blog-card">
 
                         <img
-                            src="assets/workshop-training.jpg"
+                            src="{{ asset('assets/workshop-training.jpg') }}"
                             alt="Repair workshop"
                         >
 
@@ -124,7 +124,7 @@
                             help.
                         </p>
 
-                        <a class="textlink" href="contact.html">
+                        <a class="textlink" href="{{ route('contact') }}">
                             Ask Jamkat →
                         </a>
 
