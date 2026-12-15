@@ -107,6 +107,42 @@ document.addEventListener('DOMContentLoaded', () => {
         updateParallax();
     }
 
+    const parallaxBands = document.querySelectorAll('[data-parallax-band]');
+
+    if (!reducedMotion && parallaxBands.length) {
+        let bandParallaxScheduled = false;
+
+        function updateBandParallax() {
+            const viewportHeight = window.innerHeight;
+
+            parallaxBands.forEach(band => {
+                const rect = band.getBoundingClientRect();
+
+                if (rect.bottom < -120 || rect.top > viewportHeight + 120) return;
+
+                const progress =
+                    (viewportHeight - rect.top) /
+                    (viewportHeight + rect.height);
+                const movement = (progress - 0.5) * 48;
+
+                band.style.setProperty('--trust-parallax-y', `${movement}px`);
+            });
+
+            bandParallaxScheduled = false;
+        }
+
+        function scheduleBandParallax() {
+            if (bandParallaxScheduled) return;
+
+            requestAnimationFrame(updateBandParallax);
+            bandParallaxScheduled = true;
+        }
+
+        window.addEventListener('scroll', scheduleBandParallax, { passive: true });
+        window.addEventListener('resize', scheduleBandParallax);
+        updateBandParallax();
+    }
+
 
     /* ======================================
        3. MOUSE TILT + POINTER GLOW

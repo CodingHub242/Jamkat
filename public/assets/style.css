@@ -305,6 +305,28 @@ h3 {
     color: #fff;
     border-top: 1px solid rgba(255, 255, 255, .09);
     padding: 22px 0;
+    isolation: isolate;
+    overflow: hidden;
+    position: relative;
+}
+
+.trustbar::before {
+    background:
+        radial-gradient(ellipse at 12% 50%, rgba(255, 138, 24, .14), transparent 38%),
+        radial-gradient(ellipse at 84% 45%, rgba(46, 108, 164, .23), transparent 42%),
+        repeating-linear-gradient(115deg, rgba(255, 255, 255, .025) 0 1px, transparent 1px 48px);
+    content: '';
+    inset: -100% 0;
+    pointer-events: none;
+    position: absolute;
+    transform: translate3d(0, var(--trust-parallax-y, 0px), 0);
+    will-change: transform;
+    z-index: -1;
+}
+
+.trustbar > .container {
+    position: relative;
+    z-index: 1;
 }
 
 .trustgrid {

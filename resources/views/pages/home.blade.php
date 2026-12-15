@@ -66,7 +66,7 @@
 
 
         <!-- Trust Bar -->
-        <section class="trustbar">
+        <section class="trustbar" data-parallax-band>
 
             <div class="container trustgrid">
 
