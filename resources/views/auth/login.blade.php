@@ -87,7 +87,7 @@
                 <button type="submit" class="btn btn-primary btn-auth">Sign In</button>
             </form>
 
-            <div class="portal-divider"><span>Other Portals</span></div>
+            <!-- <div class="portal-divider"><span>Other Portals</span></div>
 
             <div class="portal-links">
                 <a href="{{ route('customer.login') }}" class="portal-link customer">
@@ -105,7 +105,7 @@
                         <div class="portal-link-desc">Access training courses, watch videos, track progress</div>
                     </div>
                 </a>
-            </div>
+            </div> -->
 
             <div class="auth-footer">
                 <a href="{{ route('home') }}">← Back to website</a>

@@ -92,10 +92,10 @@
                                 </td>
                                 <td>
                                     <a href="{{ route('admin.training.courses.modules.index', $course) }}" class="btn btn-outline btn-sm" style="color:var(--ink);border-color:var(--line);" title="Manage Modules">Modules</a>
-                                    <a href="{{ route('admin.training.courses.edit', $course) }}" class="btn btn-outline btn-sm" style="color:var(--ink);border-color:var(--line);margin-left:4px;">Edit</a>
+                                    <a href="{{ route('admin.training.courses.edit', $course) }}" class="btn btn-outline btn-sm" style="color:var(--ink);border-color:var(--line);margin-left:4px;border-radius: 0px;width:50px;padding: 5px;">Edit</a>
                                     <form method="POST" action="{{ route('admin.training.courses.destroy', $course) }}" style="display:inline;" onsubmit="return confirm('Delete this course?')">
                                         @csrf @method('DELETE')
-                                        <button type="submit" class="btn btn-outline btn-sm" style="color:var(--danger);border-color:var(--danger);margin-left:4px;">Delete</button>
+                                        <button type="submit" class="btn btn-outline btn-sm" style="color:var(--danger);border-color:var(--danger);margin-left:4px;border-radius: 0px;margin-top: 5px;padding: 5px;">Delete</button>
                                     </form>
                                 </td>
                             </tr>
